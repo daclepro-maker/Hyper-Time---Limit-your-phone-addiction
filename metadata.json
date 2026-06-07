@@ -1,0 +1,6 @@
+{
+  "name": "Hyper-Time",
+  "description": "Companion habit tracker enforcing Chore penalty balances on exceeded screen stats, featuring analytics, friend ranks, and PDF report triggers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
